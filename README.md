@@ -9,7 +9,7 @@ NexSync is a full-stack chat application built with **Node.js**, **Express**, an
 ## Preview
 
 ```
-https://nexsync-xxxx.onrender.com
+https://nexsync-7jcc.onrender.com/
 ```
 
 > Two devices. One URL. No setup required for end users.
